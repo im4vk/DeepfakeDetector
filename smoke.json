@@ -1,0 +1,13 @@
+{
+  "input_path": "deepfake-detector/sample.png",
+  "final_probability": 0.5,
+  "label": "fake",
+  "scores": {
+    "freq": 0.5,
+    "rppg": 0.5,
+    "av": 0.5,
+    "geom": 0.5,
+    "cnn": 0.5
+  },
+  "provenance": null
+}

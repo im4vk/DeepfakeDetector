@@ -1,0 +1,11 @@
+file_path,label,quality,source,duration_sec
+real_samples/person1_interview.mp4,0,high,interview,120
+real_samples/person2_presentation.mp4,0,medium,presentation,180
+real_samples/person3_selfie.mp4,0,high,selfie,30
+real_samples/person4_news.mp4,0,high,news,240
+real_samples/person5_casual.mp4,0,medium,casual,90
+fake_samples/deepfake_person1.mp4,1,high,faceswap,120
+fake_samples/deepfake_person2.mp4,1,medium,neural_talking_heads,180
+fake_samples/deepfake_person3.mp4,1,high,first_order_motion,30
+fake_samples/deepfake_person4.mp4,1,low,wav2lip,240
+fake_samples/deepfake_person5.mp4,1,medium,faceswap,90

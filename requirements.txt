@@ -1,0 +1,16 @@
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.11
+librosa>=0.10
+soundfile>=0.12
+ffmpeg-python>=0.2
+tqdm>=4.66
+pydantic>=2.7
+# Testing dependencies
+pytest>=7.4
+pytest-cov>=4.1
+
+# Optional performance dependencies
+psutil>=5.8.0          # Enhanced memory monitoring (optional)
+# Optional for CNN detector (install manually if needed):
+# onnxruntime>=1.18
